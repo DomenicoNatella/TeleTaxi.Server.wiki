@@ -1,13 +1,13 @@
-### ## 1.	Introduzione
+# 1.	Introduzione
 Il Requirement Analysis Document è un tipo di documento utile alla descrizione dei requisiti del sistema in analisi.
 ## 1.1	Scopo del sistema
 TeleTaxi è un sistema che garantisce una migliore allocazione delle corse effettuate dai taxi e una diminuzione dei tempi di risposta alle richieste dei clienti. L’obiettivo del documento è quello di fornire le funzionalità di base relative al sistema TeleTaxi e le estensioni possibili. 
 
-## # 1.2	Ambito di applicazione del sistema
+## 1.2	Ambito di applicazione del sistema
 Il sistema si prefigge di gestire in modo dinamico una flotta di taxi sulla base della coda delle richieste provenienti dagli utenti. Per chiedere un taxi, il cliente può interagire con TeleTaxi in varie modalità fornendo il punto di partenza della corsa e ottenendo in tempi rapidi e certi il numero di un taxi libero e il tempo stimato d’attesa. Il sistema consente al cliente di richiedere servizi speciali (colli ingombranti, animali, disabili, destinazione extraurbana) che sono gestiti con taxi opportunamente attrezzati.
 
 ## 1.3	Funzionalità principali del sistema
-# Il sistema è in grado di:
+### Il sistema è in grado di:
 •	Mettere a disposizione le funzionalità di richiesta taxi mediante alcuni supporti elencati di seguito:
 o	Chiamata tramite operatore
 o	Applicazione mobile
